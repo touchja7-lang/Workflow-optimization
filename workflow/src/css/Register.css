@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1a1a64;
+    color: white;
+}
+
+#SideRegister{
+    grid-area: side;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10vw;
+}
+
+#MainRegister{
+    grid-area: main;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5vw;
+}
+
+#Register{
+    display: grid;
+    grid-template: 
+    "side main";
+}

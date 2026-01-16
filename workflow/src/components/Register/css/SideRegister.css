@@ -1,0 +1,44 @@
+#SideRegister{
+    text-align: left;
+}
+
+.side-text-box{
+    gap: 20px;
+}
+
+.side-text-box p{
+    font-size: 24px;
+    gap: 20px;
+}
+
+.side-text-box h1{
+    font-size: 53px;
+}
+
+.contact-box{
+    margin-top: 12px;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-box p{
+    font-size: 20px;
+}
+
+.email-box{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.tel-box{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.icon{
+    font-size: 35px;
+}
